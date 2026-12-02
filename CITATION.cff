@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+
+title: "SEISMIC SHIFT Breathlessness Pathway Simulator"
+
+message: >
+  This software accompanies the manuscript
+  "Healthcare redesign for an undifferentiated symptom:
+  Evidence from a breathlessness multidisciplinary team pathway".
+  If you use this software, please cite both the software release
+  and the associated publication.
+
+type: software
+
+authors:
+  - family-names: Clark
+    given-names: Ruaridh
+    affiliation: University of Strathclyde
+
+abstract: >
+  A Streamlit-based discrete-event simulation model developed as part
+  of the SEISMIC SHIFT project in collaboration with NHS Lanarkshire.
+  The software was used to investigate the operational, workforce,
+  and cost implications of a multidisciplinary breathlessness pathway.
+
+keywords:
+  - healthcare simulation
+  - discrete-event simulation
+  - breathlessness
+  - pathway redesign
+  - NHS Lanarkshire
+  - Streamlit
+
+license: MIT
+
+repository-code: https://github.com/USERNAME/REPOSITORY
+
+version: "1.0.0"
+
+date-released: 2026-12-02
+
+preferred-citation:
+  type: article
+  title: "Healthcare redesign for an undifferentiated symptom: Evidence from a breathlessness multidisciplinary team pathway"
+  authors:
+    - family-names: Clark
+      given-names: Ruaridh
+  status: submitted
