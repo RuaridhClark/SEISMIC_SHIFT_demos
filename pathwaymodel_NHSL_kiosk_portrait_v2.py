@@ -438,9 +438,12 @@ def render():
         }
 
         .kiosk-section-label {
+            display:block;
             font-size:.92rem;
             font-weight:600;
             color:#1C2747;
+            line-height:1.4;
+            margin-bottom:6px;
         }
 
         .kiosk-legend {
