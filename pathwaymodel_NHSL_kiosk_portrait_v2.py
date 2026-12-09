@@ -596,7 +596,7 @@ def render():
         ):
             st.markdown(
                 '<div class="kiosk-section-label">'
-                'Current pathway — fixed reference</div>',
+                'Current pathway — fixed reference&nbsp;</div>',
                 unsafe_allow_html=True,
             )
 
@@ -644,7 +644,7 @@ def render():
 
             st.markdown(
                 '<div class="kiosk-section-label">'
-                f'{html.escape(selected)} — your settings'
+                f'{html.escape(selected)} — your settings&nbsp;'
                 '</div>',
                 unsafe_allow_html=True,
             )
